@@ -1,40 +1,56 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: Welcome to VyomaCSS
+description: A minimal SCSS-based CSS framework for indie developers.
+template: splash
 hero:
-  tagline: Congrats on setting up a new Starlight project!
-  image:
-    file: ../../assets/houston.webp
+  tagline: Build clean, scalable UI with simple SCSS.
+  
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: Get Started
+      link: /getting-started/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
+    - text: GitHub
+      link: https://github.com/psjdeveloper/vyomacss
       icon: external
       variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## Next steps
+## Why VyomaCSS?
+
+VyomaCSS is a **lightweight, SCSS-first CSS framework** built under **Vyoma Labs**  
+for indie developers, learners, and builders who want **clarity over complexity**.
 
 <CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
-	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
-	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
-	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
-	</Card>
+  <Card title="SCSS Architecture" icon="code">
+    Built with a clean, real-world SCSS folder structure that is easy to
+    understand and customize.
+  </Card>
+
+  <Card title="Utility Classes" icon="filter">
+    Ready-to-use spacing, text, and display utilities for fast UI building.
+  </Card>
+
+  <Card title="Clean Components" icon="layout">
+    Buttons, cards, and more — minimal, readable, and extendable.
+  </Card>
+
+  <Card title="CDN & npm Support" icon="cloud">
+    Use VyomaCSS instantly via CDN or install it via npm for full control.
+  </Card>
+
+  <Card title="Beginner Friendly" icon="book">
+    Designed to help developers learn how CSS frameworks are built.
+  </Card>
+
+  <Card title="Open Source" icon="github">
+    Community-driven and open for contributions.
+  </Card>
 </CardGrid>
+
+## Quick Start (CDN)
+
+```html
+<link rel="stylesheet" href="https://psjdeveloper.github.io/vyomacss/dist/vyoma.css">
+```
